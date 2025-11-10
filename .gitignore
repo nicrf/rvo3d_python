@@ -2,12 +2,14 @@
 
 # Build artifacts
 obj/
+obj_gcc/
 *.obj
 *.pyd
 *.so
 *.exp
 *.lib
 *.dll
+*.o
 
 # PyBind11 (downloaded dependency)
 pybind11/
